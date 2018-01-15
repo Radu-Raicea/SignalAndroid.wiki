@@ -1,4 +1,5 @@
-**Team Meeting #1**
+## **Team Meeting #1**
+
 Date: January 13, 2018
 
 Participants:
@@ -14,7 +15,8 @@ Topics:
 ***
 
 
-**Team Meeting #2**
+## **Team Meeting #2**
+
 Date: January 14, 2018
 
 Participants:
