@@ -11,6 +11,9 @@ Topics:
 3. Defining the user stories and tasks for sprint 1
 
 
+***
+
+
 **Team Meeting #2**
 Date: January 14, 2018
 
