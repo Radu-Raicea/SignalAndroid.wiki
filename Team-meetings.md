@@ -49,3 +49,25 @@
 **Topics:**
 1. First meeting with TA. Asking questions about architectural diagrams
 2. Getting the 3 user stories signed
+
+
+***
+
+
+### **Team Meeting #4**
+
+**Date:** January 18, 2018
+
+**Participants:**
+1. Veken
+2. Radu
+3. Shawn
+4. Daniel
+5. Erin
+6. Gabriel
+
+**Topics:**
+1. Weekly lab meeting #1
+2. Discussing assigned tasks
+3. Estimating the man-hours for each task
+4. Working on assigned tasks
