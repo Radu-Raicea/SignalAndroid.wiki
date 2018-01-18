@@ -15,6 +15,7 @@ Tools -> Android -> SDK Manager
 
 * "Git" - https://git-scm.com/download/mac
 
+* "Gradle" - Open terminal and : $ brew install gradle
 
 # assuming your working directory is /work
 cd /work
