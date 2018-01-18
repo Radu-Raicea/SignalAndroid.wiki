@@ -30,3 +30,22 @@
 **Topics:**
 1. Planning poker for the 3 user stories of sprint 1
 2. Discussion on risk/priority of user stories of sprint 1
+
+
+***
+
+
+### **Team Meeting #3**
+
+**Date:** January 15, 2018
+
+**Participants:**
+1. Veken
+2. Radu
+3. Daniel
+4. Erin
+5. Gabriel
+
+**Topics:**
+1. First meeting with TA. Asking questions about architectural diagrams
+2. Getting the 3 user stories signed
