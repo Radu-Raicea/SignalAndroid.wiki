@@ -1,4 +1,5 @@
 "Android Studio" - https://dl.google.com/dl/android/studio/install/3.0.1.0/android-studio-ide-171.4443003-windows.exe
+
 Once Android Studio is installed, verify that the below tools are installed, by opening Android Studio, go to:
 
 Tools -> Android -> SDK Manager
