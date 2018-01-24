@@ -1,3 +1,8 @@
+# Mockup / Site Map
+https://ibb.co/fX0B8b
+(will remake with actual screenshots of the app)
+
+
 # Layer Diagram
 
 Refer to (https://msdn.microsoft.com/en-ca/library/ee658103.aspx) to see layer diagram example.
