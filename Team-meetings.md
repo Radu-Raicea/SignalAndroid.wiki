@@ -71,3 +71,24 @@
 2. Discussing assigned tasks
 3. Estimating the man-hours for each task
 4. Working on assigned tasks
+
+
+***
+
+
+### **Team Meeting #5**
+
+**Date:** January 22, 2018
+
+**Participants:**
+1. Veken
+2. Radu
+3. Shawn
+4. Daniel
+5. Erin
+6. Gabriel
+
+**Topics:**
+1. TA Meeting #2
+2. Asking questions about diagrams
+3. Asking questions about logistic of sprint deliverables
