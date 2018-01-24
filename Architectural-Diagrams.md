@@ -2,27 +2,27 @@
 
 Refer to (https://msdn.microsoft.com/en-ca/library/ee658103.aspx) to see layer diagram example.
 
-PRESENTATION LAYER:
+### PRESENTATION LAYER
 * xmls (/res/..)
 * Activities
 * Fragments
 * components
 
-BUSINESS LAYER:
+### BUSINESS LAYER
 * service (/src/org/thoughtcrime/securesms/service/..)
  	* service
  	* listener
  	* manager
 
-DATA LAYER:
+### DATA LAYER
 * database (/src/org/......./database/..)
 	* model
 	* loader
 
-CROSS CUTTING
+### CROSS CUTTING
 * provider
 * crypto
 
-ANDROID SDK LAYER
+### ANDROID SDK LAYER
 
 
