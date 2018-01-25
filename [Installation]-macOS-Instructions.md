@@ -1,31 +1,35 @@
-## Prerequisites
-* "Android Studio" - https://developer.android.com/studio/index.html#mac-bundle
+First things first, make sure you have all the prerequisites installed below:
+
+- Android Studio : https://developer.android.com/studio/index.html#mac-bundle
+
+Java Development Kit (JDK)
+- JDK8: http://download.oracle.com/otn-pub/java/jdk/8u161-b12/2f38c3b165be4555a1fa6e98c45e0808/jdk-8u161-macosx-x64.dmg
+- JDK9 : http://download.oracle.com/otn-pub/java/jdk/9.0.4+11/c2514751926b4512b076cc82f959763f/jdk-9.0.4_osx-x64_bin.dmg
+- Git : https://git-scm.com/download/mac
+- Gradle: Open terminal 
+```$ brew install gradle ```
 
 Once Android Studio is installed, verify that the below tools are installed, by opening Android Studio, go to:
 
-Tools -> Android -> SDK Manager 
+```
+Tools -> Android -> SDK Manager
+``` 
 
-* "Android SDK manager" 
-* "Android Support Repository" - this need to be installed via the Android SDK manager
+- Android SDK Build Tools (see buildToolsVersion in build.gradle)
+- SDK Platform (All API levels)
+- Android Support Repository
+- Google Repository
 
 
-* "Java Development Kit (JDK)" compiler for example openjdk-devel - JRE alone is not enough. At least version 7 of Java is required.
-- JDK8: javascript: http://download.oracle.com/otn-pub/java/jdk/8u161-b12/2f38c3b165be4555a1fa6e98c45e0808/jdk-8u161-macosx-x64.dmg
-- JDK9 : http://download.oracle.com/otn-pub/java/jdk/9.0.4+11/c2514751926b4512b076cc82f959763f/jdk-9.0.4_osx-x64_bin.dmg
+## Build Instructions 
+1) Clone the latest Signal repository into your workspace.
 
-* "Git" - https://git-scm.com/download/mac
+```git clone https://github.com/WhisperSystems/Signal-Android.git Signal-Android ```
 
-* "Gradle" - Open terminal and : $ brew install gradle
-
-# assuming your working directory is /work
-cd /work
-git clone https://github.com/Radu-Raicea/SignalAndroid.git Signal-Android
-cd Signal-Android
-
-# Open Android Studio 
-- Open your cloned Signal repo location on your computer as an existing project
-- Click the Run Project button for Signal
-- Create a new Virtual Device 
-- Select a Device , I suggest a Nexus 5X 
-- Build the project
+2) In Android Studio, close any currently open projects. You should see the Welcome to Android Studio window.
+3) Click Import Project
+4) Locate the Signal project you cloned, expand it, select the build.gradle file and click OK.
+5) In the following dialog, Gradle home locate the path for gradle and click OK.
+6) Configure a virtual device, an easy pick is the Nexus 5X. 
+6) Run / Build your project 
 
