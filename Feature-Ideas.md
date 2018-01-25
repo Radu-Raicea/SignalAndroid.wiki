@@ -8,3 +8,4 @@
 - Fingerprint authentication
 - Setting nicknames
 - Deleting pictures from media screen
+- Sharing multiple photos in the same time
