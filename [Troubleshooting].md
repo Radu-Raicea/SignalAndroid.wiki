@@ -62,17 +62,3 @@ cd Signal-Android
 ./gradlew build
 
 ```
-### **WINDOWS**
-### Build Signal (for experts who have all the prerequisites)
-
-# assuming your working directory is c:\work
-cd c:\work
-git clone https://github.com/WhisperSystems/Signal-Android.git Signal-Android
-cd Signal-Android
-# execute Gradle
-gradlew.bat build
-# If you see "BUILD SUCCESSFUL" then fetch and install your apk
-c:\work\Signal-Android\build\outputs\apk\Signal-website-debug-*.apk
-# cleaning up
-gradlew.bat clean
-```
