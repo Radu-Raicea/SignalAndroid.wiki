@@ -16,7 +16,10 @@ Tools -> Android -> SDK Manager
 ```
 Make sure to download via the SDK Manager: 
 
+- Android SDK Build Tools (see buildToolsVersion in build.gradle)
+- SDK Platform (All API levels)
 - Android Support Repository
+- Google Repository
 
 ## Build Instructions 
 1) Clone the latest Signal repository into your workspace.
