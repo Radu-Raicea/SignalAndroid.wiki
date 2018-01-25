@@ -92,3 +92,26 @@
 1. TA Meeting #2
 2. Asking questions about diagrams
 3. Asking questions about logistic of sprint deliverables
+
+
+***
+
+
+### **Team Meeting #6**
+
+**Date:** January 25, 2018
+
+**Participants:**
+1. Veken
+2. Radu
+3. Shawn
+4. Daniel
+5. Erin
+6. Gabriel
+
+**Topics:**
+1. Weekly lab meeting #2
+2. Discussing acceptance tests
+3. Discussing coding styles and how to enforce it
+4. Brainstorming features for the following sprints
+5. Reviewing grading scheme
