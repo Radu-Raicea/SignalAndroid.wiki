@@ -1,4 +1,10 @@
-### Build Signal (detailed, for newbies)
+## Prerequisites
+* "Android SDK manager"
+* "Android Support Repository" - this need to be installed via the Android SDK manager
+* "Java Development Kit (JDK)" compiler for example openjdk-devel - JRE alone is not enough. At least version 7 of Java is required.
+* "Git for Windows" - If you are running Windows, you will need git (https://git-scm.com/download/win) installed for this tutorial.  
+
+### Build Signal (detailed)
 ```
 # assuming the project working directory is /work
 cd /work
@@ -61,4 +67,19 @@ cd Signal-Android
 # retry the build
 ./gradlew build
 
+# If you see "BUILD SUCCESSFUL" then locate your apks as
+/work/Signal-Android/build/outputs/apk/Signal-Android-debug-unaligned.apk and
+/work/Signal-Android/build/outputs/apk/Signal-Android-release-unsigned.apk
+
+# If you wish to install the release build, it needs to be signed: https://developer.android.com/tools/publishing/app-signing.html
+
+# A quick and dirty method is:
+
+cd build/outputs/apk
+keytool -genkey -v -keystore example.keystore -alias SomeAlias -keyalg RSA -keysize 4096
+jarsigner -verbose -keystore example.keystore Signal-Android-release-unsigned.apk SomeAlias
+
+# You can now use 'Signal-Android-release-unsigned.apk' and/or rename it to what you like.
+# cleaning up
+./gradlew clean
 ```
