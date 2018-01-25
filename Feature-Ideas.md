@@ -1,0 +1,10 @@
+- Search conversations
+- Slack-like emojis
+- All media for all conversations
+- Code Snippets
+- Pinned messages
+- Replying to messages
+- Custom Themes
+- Fingerprint authentication
+- Setting nicknames
+- Deleting pictures from media screen
