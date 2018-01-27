@@ -1,6 +1,6 @@
 # Mockup / Site Map
 
-![Mockup](https://image.ibb.co/fSYugw/Mockup.png)
+![Mockup](https://github.com/Radu-Raicea/SignalAndroid/blob/390-component-diagram/SOEN390-Docs/screenshot-mockup.png)
 
 
 # Layer Diagram
