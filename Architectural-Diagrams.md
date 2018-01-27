@@ -1,6 +1,6 @@
 # Mockup / Site Map
-https://ibb.co/fX0B8b
-(will remake with actual screenshots of the app)
+
+![Mockup](https://ibb.co/dP5UEG)
 
 
 # Layer Diagram
