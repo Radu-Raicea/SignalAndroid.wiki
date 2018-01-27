@@ -1,6 +1,6 @@
 # Mockup / Site Map
 
-![Mockup](https://ibb.co/dP5UEG)
+![Mockup](https://image.ibb.co/fSYugw/Mockup.png)
 
 
 # Layer Diagram
