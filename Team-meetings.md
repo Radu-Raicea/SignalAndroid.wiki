@@ -115,3 +115,46 @@
 3. Discussing coding styles and how to enforce it
 4. Brainstorming features for the following sprints
 5. Reviewing grading scheme
+
+
+***
+
+
+### **Team Meeting #7**
+
+**Date:** January 29, 2018
+
+**Participants:**
+1. Veken
+2. Radu
+3. Shawn
+4. Daniel
+5. Erin
+6. Gabriel
+
+**Topics:**
+1. TA Meeting #3
+2. Sign off Sprint 1 issues
+3. Discussing candidate basic features to do for Sprint 2
+
+
+
+***
+
+
+### **Team Meeting #8**
+
+**Date:** January 30, 2018
+
+**Participants:**
+1. Veken
+2. Radu
+3. Shawn
+4. Daniel
+5. Erin
+6. Gabriel
+
+**Topics:**
+1. Post-mortem of Sprint 1
+2. Estimating SP of candidate basic features for Sprint 2
+3. Discussing architecture of application together
