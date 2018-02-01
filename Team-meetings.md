@@ -138,7 +138,6 @@
 3. Discussing candidate basic features to do for Sprint 2
 
 
-
 ***
 
 
@@ -158,3 +157,23 @@
 1. Post-mortem of Sprint 1
 2. Estimating SP of candidate basic features for Sprint 2
 3. Discussing architecture of application together
+
+
+***
+
+
+### **Team Meeting #9**
+
+**Date:** January 31, 2018
+
+**Participants:**
+1. Veken
+2. Radu
+3. Shawn
+4. Daniel
+5. Erin
+6. Gabriel
+
+**Topics:**
+1. Define requirements for the pinned message feature
+2. Define tasks for the user story
