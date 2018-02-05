@@ -177,3 +177,45 @@
 **Topics:**
 1. Define requirements for the pinned message feature
 2. Define tasks for the user story
+
+
+***
+
+
+### **Team Meeting #10**
+
+**Date:** February 1, 2018
+
+**Participants:**
+1. Veken
+2. Radu
+3. Shawn
+4. Daniel
+5. Erin
+6. Gabriel
+
+**Topics:**
+1. Weekly lab meeting #3
+2. Working in 2 teams: frontend and backend
+
+
+***
+
+
+### **Team Meeting #11**
+
+**Date:** February 5, 2018
+
+**Participants:**
+1. Veken
+2. Shawn
+3. Daniel
+4. Erin
+5. Gabriel
+
+**Topics:**
+1. TA Meeting #4
+2. Pair Programming
+3. Discussing difficulties of code understanding
+4. Discussing release documents and test cases
+5. Scheduling release meeting and sprint 2 user stories sign off meeting
