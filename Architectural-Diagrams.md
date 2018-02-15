@@ -2,6 +2,14 @@
 
 ![Mockup](https://github.com/Radu-Raicea/SignalAndroid/blob/390-component-diagram/SOEN390-Docs/screenshot-mockup.png)
 
+# Mockup of Nickname Implementation
+
+![Chat Settings Default]()
+![Chat Settings Changed]()
+![Chat Page]()
+![Conversations Page]()
+![Create New Message]()
+![Pinned Messages]()
 
 # Layer Diagram
 
