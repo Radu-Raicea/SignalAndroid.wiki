@@ -80,6 +80,10 @@ The ordering of import statements is:
 
 Within each grouping, the imports should be sorted alphabetically, with capital letters before lower case letters (eg. Z before a).  There should be a blank line between each major grouping.
 
+Static imports should be placed at the end, but follow the same ordering rules.
+
+Ambiguous cases should be deferred to Android Studio.
+
 ## Use Annotations
 
 Specifically, use @Override whenever possible, for clarity.
