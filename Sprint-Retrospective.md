@@ -6,8 +6,8 @@
 </object>
 
 # Sprint 2
-<object data="www.ideaboardz.com/retros/export/2630568/Sprint%202.pdf" type="application/pdf" width="700px" height="700px">
-    <embed src="www.ideaboardz.com/retros/export/2630568/Sprint%202.pdf">
-        This browser does not support PDFs. Please download the PDF to view it: <a href="www.ideaboardz.com/retros/export/2630568/Sprint%202.pdf">Download PDF</a>.</p>
+<object data="http://www.ideaboardz.com/retros/export/2630568/Sprint%202.pdf" type="application/pdf" width="700px" height="700px">
+    <embed src="http://www.ideaboardz.com/retros/export/2630568/Sprint%202.pdf">
+        This browser does not support PDFs. Please download the PDF to view it: <a href="http://www.ideaboardz.com/retros/export/2630568/Sprint%202.pdf">Download PDF</a>.</p>
     </embed>
 </object>
