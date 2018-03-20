@@ -1,11 +1,11 @@
-- Search conversations
+- Search conversations ✔️ 
 - Slack-like emojis
 - All media for all conversations
 - Code Snippets
-- Pinned messages
+- Pinned messages ✔️ 
 - Replying to messages
 - Custom Themes
 - Fingerprint authentication
-- Setting nicknames
+- Setting nicknames ✔️ 
 - Deleting pictures from media screen
 - Sharing multiple photos in the same time
