@@ -36,3 +36,6 @@ Refer to (https://msdn.microsoft.com/en-ca/library/ee658103.aspx) to see layer d
 - [UI System](https://github.com/Radu-Raicea/SignalAndroid/tree/master/SOEN390-Docs/Detailed%20Diagrams/UI%20System)
 ![UI System](https://github.com/Radu-Raicea/SignalAndroid/blob/master/SOEN390-Docs/Detailed%20Diagrams/UI%20System/Activity%20Diagram.jpg)
 
+- Unit testing Infrastucture
+
+
